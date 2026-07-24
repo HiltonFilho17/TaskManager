@@ -14,15 +14,7 @@ public class Main {
         int opcao = 0;
 
         do {
-            System.out.println("=== Gerenciador de Tarefas ===");
-            System.out.println("1- Criar nova tarefa.");
-            System.out.println("2- Listar tarefas.");
-            System.out.println("3- Concluir tarefas.");
-            System.out.println("4- Excluir tarefa.");
-            System.out.println("5- Sair");
-            System.out.print("Escolha uma das opções acima: ");
-
-
+            menuInicial();
             try {
                 opcao = Integer.parseInt(scanner.nextLine());
 
